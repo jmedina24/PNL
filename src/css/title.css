@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'Cooper Hewitt';
+    src: url('../assets/fonts/CooperHewitt/CooperHewitt-Bold.otf') format('opentype'),
+         url('../assets/fonts/CooperHewitt/CooperHewitt-Light.otf') format('opentype'),
+         url('../assets/fonts/CooperHewitt/CooperHewitt-Medium.otf') format('opentype');
+    font-style: normal;
+}
+
+body {
+    background-color: #F0F0F0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.title__container {
+    position: relative;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 40px 0px;
+}
+
+.title {
+    font-family: 'League Spartan', sans-serif;
+    font-size: 39px;
+    font-weight: bolder;
+    line-height: 3.5rem;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.6);
+    word-wrap: break-word;
+}
+
+.title__main {
+    background-color: #060503;
+    padding: 5px 20px;
+    color: #FFF;
+}
+
+.title__edition {
+    position: absolute;
+    bottom: 10px;
+    right: 0px;
+    width: 60px;
+    z-index: 1;
+    transform: translateY(70%);
+}
+
+.title__description-container {
+    margin: 50px 0px 20px 0px;
+    padding: 10px 15px;
+}
+
+.title__description {
+    font-size: 20px;
+    text-align: center;
+}
+
+.description__bold{
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+
+.title__description-box-container {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 25px;
+    background: linear-gradient(128deg, #030303 0%, #565656 80%);
+}
+
+.description__text {
+    color: white;
+    font-size: 18px;
+}
+
+.description__text-bold{
+    font-weight: 700;
+    font-style: italic;
+}
+
+.description__text-design{
+    font-style: italic;
+}
+
+.title__last-description-container{
+    margin: 20px;
+}
+
+.title__last-description{
+    font-family: 'League Spartan', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+}
+

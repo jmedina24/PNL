@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Cooper Hewitt';
+    src: url('../assets/fonts/CooperHewitt/CooperHewitt-Bold.otf') format('otf'),
+         url('../assets/fonts/CooperHewitt/CooperHewitt-Light.otf') format('otf'),
+         url('../assets/fonts/CooperHewitt/CooperHewitt-Medium.otf') format('otf');
+    font-style: normal;
+}
+
+.whyPNL__container{
+    background-color: #000;
+    padding: 40px 20px;
+}
+
+.whyPNL__title{
+    font-family: 'Cooper Hewitt', sans-serif;
+    font-size: 35px;
+    line-height: 2.5rem;
+    letter-spacing: 2px;
+    color: white;
+    text-align: center;
+}
+
+.whyPNL__description-container{
+    padding: 40px 10px 0px 10px;
+}
+
+.whyPNL__description{
+    color: white;
+    font-size: 18px;
+}
+
+.whyPNL__description-style-bi{
+    font-weight: 700;
+    font-style: italic;
+}
+
+.whyPNL__description-style-bu{
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.whyPNL__description-style-i{
+    font-style: italic;
+}
+
+.whyPNL__capability-container{
+    margin-top: 40px;
+    background-color: #E3E3E3;
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+
+.whyPNL__capability-title{
+    font-family: 'Cooper Hewitt', sans-serif;
+    color: black;
+    font-weight: 700;
+}
+
+.whyPNL__capability-list{
+    margin-top: 15px;
+}
+
+.whyPNL_capability-item{
+    color: black;
+    margin-bottom: 10px;
+}
+
+.whyPNL__capability-conclusion-container{
+    border: 2px solid black;
+}
+
+.whyPNL__capability-conclusion{
+    padding: 0px 10px;
+    color: black;
+}
+
+.whyPNL__capability-special-text{
+    font-family: 'Cooper Hewitt', sans-serif;
+    color: red;
+}
